@@ -30,7 +30,6 @@ You can download and install the dependencies mentioned above using `pip` as:
 ```
 pip install virtualenv
 pip install SQLAlchemy
-pip install postgres
 pip install Flask
 pip install Flask-Migrate
 ```
@@ -76,7 +75,7 @@ Overall:
 * Models are located in the `MODELS` section of `app.py`.
 * Controllers are also located in `app.py`.
 * The web frontend is located in `templates/`, which builds static assets deployed to the web server at `static/`.
-* Web forms for creating data are located in `form.py`
+* Web forms for creating data are located in `forms.py`
 
 
 Highlight folders:
@@ -138,8 +137,8 @@ Best of luck in your final project! Fyyur depends on you!
 ## Development Setup
 1. **Download the project starter code locally**
 ```
-git clone https://github.com/udacity/FSND.git
-cd FSND/projects/01_fyyur/starter_code 
+git clone https://github.com/udacity/cd0046-SQL-and-Data-Modeling-for-the-Web.git
+cd cd0046-SQL-and-Data-Modeling-for-the-Web
 ```
 
 2. **Create an empty repository in your Github account online. To change the remote repository path in your local repository, use the commands below:**
@@ -173,8 +172,6 @@ pip install -r requirements.txt
 
 5. **Run the development server:**
 ```
-export FLASK_APP=myapp
-export FLASK_ENV=development # enables debug mode
 python3 app.py
 ```
 
@@ -182,8 +179,7 @@ python3 app.py
 Navigate to project homepage [http://127.0.0.1:5000/](http://127.0.0.1:5000/) or [http://localhost:5000](http://localhost:5000) 
 
 ## Troubleshooting:
-- If you encounter any dependency errors, please ensure that you are using Python 3.9 or lower.
-- If you are still facing the dependency errors, follow the given commands:
-  - `using pip install --upgrade flask-moment`
-  - `Using pip install Werkzeug==2.0.0`
-  - `Using pip uninstall Flask and then pip install flask==2.0.3`
+- Use Python 3.10 to 3.15. If you encounter dependency errors, create a fresh virtual environment and install the pinned dependencies again:
+```
+python -m pip install -r requirements.txt
+```

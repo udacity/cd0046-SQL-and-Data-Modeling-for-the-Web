@@ -1,5 +1,11 @@
-babel==2.9.0
-python-dateutil==2.6.0
-flask-moment==0.11.0
-flask-wtf==0.14.3
-flask_sqlalchemy==2.4.4
+Flask==2.2.5
+Werkzeug==2.3.8
+Flask-SQLAlchemy==2.5.1
+SQLAlchemy==1.4.54
+Flask-Migrate==4.0.7
+Flask-WTF==0.15.1
+WTForms==2.3.3
+Flask-Moment==1.0.6
+Babel==2.16.0
+python-dateutil==2.9.0.post0
+psycopg2-binary==2.9.13
